@@ -1,4 +1,4 @@
-# TrustLine — Test Results (Phase 13, 2026-12-04)
+# TrustLine Test Results (Phase 13, 2026-12-04)
 
 > All results below are actual measured values. No test result is fabricated.
 
@@ -23,10 +23,10 @@
 | Starlette version | 1.10.0 |
 
 **Skipped test sets** (not failures):
-- `test_live_integration.py` (3) — requires `TRUSTLINE_LIVE_TESTS=1`
-- `test_live_multilingual.py` (1) — requires `TRUSTLINE_LIVE_MULTILINGUAL=1`
-- `test_live_vision.py` (2) — requires `TRUSTLINE_LIVE_VISION=1`
-- `test_browser_crop.py` (1) — requires opt-in flag
+- `test_live_integration.py` (3) requires `TRUSTLINE_LIVE_TESTS=1`
+- `test_live_multilingual.py` (1) requires `TRUSTLINE_LIVE_MULTILINGUAL=1`
+- `test_live_vision.py` (2)  requires `TRUSTLINE_LIVE_VISION=1`
+- `test_browser_crop.py` (1)  requires opt-in flag
 
 ### Frontend (Vitest)
 
@@ -170,7 +170,7 @@ Scope: SYNTHETIC_DEMO tariffs only. No real operator tariff verified.
 ## Screenshot analysis
 
 Offline checks (mocked): **6/6 passed**.
-Live OCR character-error-rate: **NOT RUN** — no vision model configured.
+Live OCR character-error-rate: **NOT RUN** no vision model configured.
 No result fabricated.
 
 ---
