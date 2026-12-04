@@ -1,4 +1,4 @@
-# TrustLine — Known Limitations
+# TrustLine Known Limitations
 
 ## AI and accuracy
 
