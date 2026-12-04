@@ -1,4 +1,4 @@
-# TrustLine — CAIMEx Integration Details
+# TrustLine CAIMEx Integration Details
 
 This document describes exactly how TrustLine uses CAIMEx. It
 distinguishes features implemented in TrustLine's Python backend from
@@ -26,7 +26,7 @@ The model identifier returned by CAIMEx in the live evaluation was
 
 ## 2. Versioned system prompts
 
-### Scam Checker — `SCAM_DETECTION_SYSTEM_PROMPT` v2.0.0
+### Scam Checker  `SCAM_DETECTION_SYSTEM_PROMPT` v2.0.0
 
 Defined in `app/core/prompts.py`. Key properties:
 
@@ -91,15 +91,15 @@ CAIMEx API call (extraction)
   └── tools: [lookup_expected_charge]   ← TrustLine-defined tool schema
     ↓
 If model calls lookup_expected_charge:
-  └── _execute_lookup_tool()  — TrustLine Python, runs the Decimal engine
+  └── _execute_lookup_tool()   TrustLine Python, runs the Decimal engine
       Result sent back to model as tool response
     ↓
 Final JSON extraction response
     ↓
 ExtractedBillingInfo (Pydantic validated, field validators clean values)
     ↓
-calculate_expected_charge()  — TrustLine Python, Decimal engine, INDEPENDENT
-compare_with_actual()        — TrustLine Python
+calculate_expected_charge()  TrustLine Python, Decimal engine, INDEPENDENT
+compare_with_actual()        TrustLine Python
     ↓
 ChargeExplainResponse
 ```
