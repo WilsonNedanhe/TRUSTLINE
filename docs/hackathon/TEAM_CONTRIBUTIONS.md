@@ -1,4 +1,4 @@
-# TrustLine — Team Contributions
+# TrustLine Team Contributions
 
 > **Instructions**: Fill in actual team member names and contributions
 > before submission.
