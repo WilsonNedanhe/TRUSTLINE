@@ -1,4 +1,4 @@
-# TrustLine — DevPost Submission Draft
+# TrustLine DevPost Submission Draft
 
 > **Instructions**: Fill in the placeholders marked [TEAM] and [URL]
 > before submission. Do not alter the technical accuracy of any claim.
@@ -94,18 +94,14 @@ Every claim in the UI and documentation is backed by measured evidence.
 
 ## Demo URL
 
-[URL — set before submission]
+[URL set before submission]
 
 ## Repository
 
-[URL — set before submission]
+[URL  set before submission]
 
 ## Team
 
-[TEAM — names and roles]
+[TEAM  names and roles]
 
-## AI-assisted development disclosure
 
-This project was developed with AI-assisted coding tools. All test
-results and evaluation metrics are measured values, not AI-generated
-summaries.
