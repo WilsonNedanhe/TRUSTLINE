@@ -1,4 +1,4 @@
-# TrustLine ZW — Phase 8: Intelligent Charge Explainer Specification
+# TrustLine ZW Phase 8: Intelligent Charge Explainer Specification
 
 **Status**: Implemented (synthetic demonstration tariffs only)  
 **Version**: 1.0 · 2026-12-04
@@ -78,13 +78,13 @@ Comparison: `difference = actual − expected`, quantized to 2 decimals.
 `|difference| ≤ 0.005` (half of the smallest cent) → VERIFIED_CHARGE,
 otherwise POTENTIAL_DISCREPANCY.
 
-Rounding rules take the form `MODE_DECIMALS` — `UP_2`, `DOWN_2`,
-`HALF_UP_2` — applied via `Decimal.quantize`.
+Rounding rules take the form `MODE_DECIMALS`  `UP_2`, `DOWN_2`,
+`HALF_UP_2` applied via `Decimal.quantize`.
 
 ## 5. CAIMEx integration
 
 - Versioned prompt (`charge_prompts.py` v1.0.0) extracts operator, service,
-  charged amount, currency, usage, transaction details — null when not
+  charged amount, currency, usage, transaction details  null when not
   established. The AI never calculates.
 - A `lookup_expected_charge` tool is offered to tool-capable models; its
   executor runs the deterministic engine and returns authoritative values.
@@ -108,7 +108,7 @@ Rounding rules take the form `MODE_DECIMALS` — `UP_2`, `DOWN_2`,
 ## 7. Out of scope (by design)
 
 - Charge Explainer for real operator tariffs (requires independently
-  verified entries — see TARIFFS.md).
+  verified entries  see TARIFFS.md).
 - Automatic complaint submission.
 - Currency conversion.
 - Persistent storage of billing data or customer messages.
