@@ -22,7 +22,7 @@
 - Per-client: 10 req/min (configurable via `RATE_LIMIT_RPM`)
 - Global: 100 req/min (`RATE_LIMIT_GLOBAL_RPM`)
 - Concurrent inferences: 5 per client (`RATE_LIMIT_CONCURRENT`)
-- **Limitation**: in-memory — not shared across workers or restarts.
+- **Limitation**: in-memory not shared across workers or restarts.
 
 ### Input validation
 - Request body limit: 16 KB (API), 5 MB (screenshot upload)
@@ -64,6 +64,6 @@
 - All Shona and Ndebele copy is machine-generated and unreviewed.
 - No user authentication; anyone with the URL can submit (rate-limited).
 - CAIMEx data retention and inference hosting location: **not
-  independently verified** — consult the CAIMEx dashboard and T&Cs.
+  independently verified**  consult the CAIMEx dashboard and T&Cs.
 - Synthetic tariffs only in the Charge Explainer; not real operator
   rates.
