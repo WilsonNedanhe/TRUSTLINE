@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TrustLine
 
 **AI-powered fraud detection and charge transparency for Zimbabwean mobile users.**
@@ -244,3 +245,7 @@ reviewed; test results, evaluation metrics, and security findings
 reported here are actual measured values, not AI-generated summaries.
 Financial calculations use deterministic Python `Decimal` arithmetic
 independent of any AI model.
+=======
+# TRUSTLINE
+TrustLine is an AI-powered assistant that protects Zimbabwean mobile users from scams, explains confusing charges and provides safe guidance in English, Shona and Ndebele.
+>>>>>>> 1a5636c258326742935185005a5c1a2ef0a23496
