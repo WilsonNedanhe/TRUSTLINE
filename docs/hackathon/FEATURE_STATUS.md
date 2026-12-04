@@ -1,4 +1,4 @@
-# TrustLine — Feature Status (Phase 13 audit)
+# TrustLine Feature Status (Phase 13 audit)
 
 **Date**: 2026-12-04  **Tag**: v1.0.0-rc.1
 
