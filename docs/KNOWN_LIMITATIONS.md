@@ -51,7 +51,7 @@
 ## Security
 
 - No user authentication (anyone with the URL can submit, rate-limited).
-- CSP is permissive for `unsafe-inline` styles — tighten before general
+- CSP is permissive for `unsafe-inline` styles tighten before general
   public release.
 
 ## Performance
