@@ -1,0 +1,597 @@
+{
+  "reference_cases_total": 24,
+  "reference_cases_passed": 24,
+  "reference_established_by": "hand computation from the published tariff table, independent of the charge engine",
+  "tariff_scope": "SYNTHETIC_DEMO tariffs only — no verified operator tariff was tested",
+  "cases": [
+    {
+      "case": "tier_1_send",
+      "request": {
+        "operator": "EcoCash",
+        "service": "send_money",
+        "currency": "USD",
+        "charged": "0.15",
+        "txn": "7.50"
+      },
+      "expected": {
+        "expected_charge": "0.15",
+        "status": "VERIFIED_CHARGE",
+        "difference": "0.00"
+      },
+      "actual": {
+        "expected_charge": "0.15",
+        "actual_charge": "0.15",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/ecocash/send-money",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "tier_2_send",
+      "request": {
+        "operator": "EcoCash",
+        "service": "send_money",
+        "currency": "USD",
+        "charged": "0.50",
+        "txn": "25.00"
+      },
+      "expected": {
+        "expected_charge": "0.50",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "0.50",
+        "actual_charge": "0.50",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/ecocash/send-money",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "tier_2_discrepancy",
+      "request": {
+        "operator": "EcoCash",
+        "service": "send_money",
+        "currency": "USD",
+        "charged": "2.50",
+        "txn": "25.00"
+      },
+      "expected": {
+        "expected_charge": "0.50",
+        "status": "POTENTIAL_DISCREPANCY",
+        "difference": "2.00"
+      },
+      "actual": {
+        "expected_charge": "0.50",
+        "actual_charge": "2.50",
+        "difference": "2.00",
+        "status": "POTENTIAL_DISCREPANCY",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/ecocash/send-money",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "tier_3_send",
+      "request": {
+        "operator": "EcoCash",
+        "service": "send_money",
+        "currency": "USD",
+        "charged": "1.00",
+        "txn": "75.00"
+      },
+      "expected": {
+        "expected_charge": "1.00",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "1.00",
+        "actual_charge": "1.00",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/ecocash/send-money",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "tier_cap_send",
+      "request": {
+        "operator": "EcoCash",
+        "service": "send_money",
+        "currency": "USD",
+        "charged": "2.00",
+        "txn": "1500.00"
+      },
+      "expected": {
+        "expected_charge": "2.00",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "2.00",
+        "actual_charge": "2.00",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/ecocash/send-money",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "percentage_fee",
+      "request": {
+        "operator": "EcoCash",
+        "service": "cash_out",
+        "currency": "USD",
+        "charged": "1.50",
+        "txn": "100.00"
+      },
+      "expected": {
+        "expected_charge": "1.50",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "1.50",
+        "actual_charge": "1.50",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/ecocash/cash-out",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "percentage_minimum",
+      "request": {
+        "operator": "EcoCash",
+        "service": "cash_out",
+        "currency": "USD",
+        "charged": "0.50",
+        "txn": "10.00"
+      },
+      "expected": {
+        "expected_charge": "0.50",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "0.50",
+        "actual_charge": "0.50",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/ecocash/cash-out",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "percentage_cap",
+      "request": {
+        "operator": "EcoCash",
+        "service": "cash_out",
+        "currency": "USD",
+        "charged": "25.00",
+        "txn": "5000.00"
+      },
+      "expected": {
+        "expected_charge": "25.00",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "25.00",
+        "actual_charge": "25.00",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/ecocash/cash-out",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "fixed_fee_topup",
+      "request": {
+        "operator": "EcoCash",
+        "service": "wallet_topup",
+        "currency": "USD",
+        "charged": "0.25"
+      },
+      "expected": {
+        "expected_charge": "0.25",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "0.25",
+        "actual_charge": "0.25",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/ecocash/wallet-topup",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "fixed_plus_percentage",
+      "request": {
+        "operator": "EcoCash",
+        "service": "bank_to_wallet",
+        "currency": "USD",
+        "charged": "1.60",
+        "txn": "200.00"
+      },
+      "expected": {
+        "expected_charge": "1.60",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "1.60",
+        "actual_charge": "1.60",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/ecocash/bank-to-wallet",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "fixed_plus_percentage_cap",
+      "request": {
+        "operator": "EcoCash",
+        "service": "bank_to_wallet",
+        "currency": "USD",
+        "charged": "10.00",
+        "txn": "2000.00"
+      },
+      "expected": {
+        "expected_charge": "10.00",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "10.00",
+        "actual_charge": "10.00",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/ecocash/bank-to-wallet",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "per_unit_voice",
+      "request": {
+        "operator": "Econet",
+        "service": "voice_call",
+        "currency": "USD",
+        "charged": "1.44",
+        "usage": "12",
+        "usage_unit": "minute"
+      },
+      "expected": {
+        "expected_charge": "1.44",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "1.44",
+        "actual_charge": "1.44",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/econet/voice",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "per_unit_bundle_fixed",
+      "request": {
+        "operator": "Econet",
+        "service": "data_bundle",
+        "currency": "USD",
+        "charged": "3.00"
+      },
+      "expected": {
+        "expected_charge": "3.00",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "3.00",
+        "actual_charge": "3.00",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/econet/data-bundle",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "per_unit_sms",
+      "request": {
+        "operator": "NetOne",
+        "service": "sms",
+        "currency": "USD",
+        "charged": "0.25",
+        "usage": "5",
+        "usage_unit": "sms"
+      },
+      "expected": {
+        "expected_charge": "0.25",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "0.25",
+        "actual_charge": "0.25",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/netone/sms",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "per_unit_data_cap",
+      "request": {
+        "operator": "NetOne",
+        "service": "data_payg",
+        "currency": "USD",
+        "charged": "5.00",
+        "usage": "100",
+        "usage_unit": "MB"
+      },
+      "expected": {
+        "expected_charge": "5.00",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "5.00",
+        "actual_charge": "5.00",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/netone/data-payg",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "rounding_up",
+      "request": {
+        "operator": "Telecel",
+        "service": "data_payg",
+        "currency": "USD",
+        "charged": "0.27",
+        "usage": "2.2",
+        "usage_unit": "MB"
+      },
+      "expected": {
+        "expected_charge": "0.27",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "0.27",
+        "actual_charge": "0.27",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/telecel/data-payg",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "telecel_data_cap",
+      "request": {
+        "operator": "Telecel",
+        "service": "data_payg",
+        "currency": "USD",
+        "charged": "4.00",
+        "usage": "50",
+        "usage_unit": "MB"
+      },
+      "expected": {
+        "expected_charge": "4.00",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "4.00",
+        "actual_charge": "4.00",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/telecel/data-payg",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "telecel_sms",
+      "request": {
+        "operator": "Telecel",
+        "service": "sms",
+        "currency": "USD",
+        "charged": "0.60",
+        "usage": "10",
+        "usage_unit": "sms"
+      },
+      "expected": {
+        "expected_charge": "0.60",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "0.60",
+        "actual_charge": "0.60",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/telecel/sms",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "missing_usage",
+      "request": {
+        "operator": "NetOne",
+        "service": "data_payg",
+        "currency": "USD",
+        "charged": "3.00"
+      },
+      "expected": {
+        "expected_charge": null,
+        "status": "INSUFFICIENT_INFORMATION"
+      },
+      "actual": {
+        "expected_charge": null,
+        "actual_charge": null,
+        "difference": null,
+        "status": "INSUFFICIENT_INFORMATION",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/netone/data-payg",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "missing_actual",
+      "request": {
+        "operator": "EcoCash",
+        "service": "send_money",
+        "currency": "USD",
+        "txn": "25.00"
+      },
+      "expected": {
+        "expected_charge": "0.50",
+        "status": "INSUFFICIENT_INFORMATION",
+        "actual_charge": null
+      },
+      "actual": {
+        "expected_charge": "0.50",
+        "actual_charge": null,
+        "difference": null,
+        "status": "INSUFFICIENT_INFORMATION",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/ecocash/send-money",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    },
+    {
+      "case": "expired_tariff",
+      "request": {
+        "operator": "Econet",
+        "service": "sms",
+        "currency": "USD",
+        "charged": "0.20",
+        "usage": "5",
+        "usage_unit": "sms"
+      },
+      "expected": {
+        "status": "UNSUPPORTED_TARIFF",
+        "expected_charge": null
+      },
+      "actual": {
+        "expected_charge": null,
+        "actual_charge": null,
+        "difference": null,
+        "status": "UNSUPPORTED_TARIFF",
+        "currency": "USD",
+        "tariff_source": null,
+        "tariff_effective_date": null
+      },
+      "match": true
+    },
+    {
+      "case": "unsupported_currency",
+      "request": {
+        "operator": "EcoCash",
+        "service": "send_money",
+        "currency": "ZWG",
+        "charged": "0.50",
+        "txn": "25.00"
+      },
+      "expected": {
+        "status": "UNSUPPORTED_TARIFF"
+      },
+      "actual": {
+        "expected_charge": null,
+        "actual_charge": null,
+        "difference": null,
+        "status": "UNSUPPORTED_TARIFF",
+        "currency": "ZWG",
+        "tariff_source": null,
+        "tariff_effective_date": null
+      },
+      "match": true
+    },
+    {
+      "case": "unsupported_service",
+      "request": {
+        "operator": "Telecel",
+        "service": "send_money",
+        "currency": "USD",
+        "charged": "0.50",
+        "txn": "25.00"
+      },
+      "expected": {
+        "status": "UNSUPPORTED_TARIFF"
+      },
+      "actual": {
+        "expected_charge": null,
+        "actual_charge": null,
+        "difference": null,
+        "status": "UNSUPPORTED_TARIFF",
+        "currency": "USD",
+        "tariff_source": null,
+        "tariff_effective_date": null
+      },
+      "match": true
+    },
+    {
+      "case": "currency_mismatch",
+      "request": {
+        "operator": "EcoCash",
+        "service": "cash_out",
+        "currency": "USD",
+        "charged": "0.50",
+        "txn": "10.00"
+      },
+      "expected": {
+        "expected_charge": "0.50",
+        "status": "VERIFIED_CHARGE"
+      },
+      "actual": {
+        "expected_charge": "0.50",
+        "actual_charge": "0.50",
+        "difference": "0.00",
+        "status": "VERIFIED_CHARGE",
+        "currency": "USD",
+        "tariff_source": "https://example.org/synthetic/ecocash/cash-out",
+        "tariff_effective_date": "2026-01-01"
+      },
+      "match": true
+    }
+  ],
+  "ai_override_check": {
+    "check": "ai_cannot_override_financials",
+    "expected_charge": "0.50",
+    "difference": "2.00",
+    "status": "POTENTIAL_DISCREPANCY",
+    "complaint_quotes_engine_values": true,
+    "match": true
+  },
+  "currency_handling": "no cross-currency conversion attempted; ZWG lookup correctly UNSUPPORTED_TARIFF"
+}

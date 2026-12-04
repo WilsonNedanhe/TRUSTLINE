@@ -1,0 +1,45 @@
+{
+  "checks_total": 7,
+  "passed": 6,
+  "failed": 0,
+  "not_run": 1,
+  "live_ocr_status": "not executed in this run - no vision model configured",
+  "privacy_note": "no real customer screenshots used; all pixels synthetic",
+  "checks": [
+    {
+      "check": "reject_garbage",
+      "outcome": "PASS",
+      "detail": "non-image bytes rejected"
+    },
+    {
+      "check": "reject_wrong_mime",
+      "outcome": "PASS",
+      "detail": "only png/jpeg/webp accepted"
+    },
+    {
+      "check": "metadata_stripped",
+      "outcome": "PASS",
+      "detail": "textual metadata not present in the transmitted image"
+    },
+    {
+      "check": "pixel_limit",
+      "outcome": "PASS",
+      "detail": "oversized raster rejected"
+    },
+    {
+      "check": "embedded_injection_flagged",
+      "outcome": "PASS",
+      "detail": "OCR-style text routed through the same injection detector; flagged=True"
+    },
+    {
+      "check": "blurry_render_generated",
+      "outcome": "PASS",
+      "detail": "synthetic blurry screenshot generated for live evaluation use"
+    },
+    {
+      "check": "live_ocr_cer",
+      "outcome": "NOT_RUN",
+      "detail": "no vision model configured (CAIMEX_VISION_MODEL unset) — character error rate for clear/blurry/multi-language screenshots NOT measured"
+    }
+  ]
+}
