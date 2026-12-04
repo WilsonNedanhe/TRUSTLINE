@@ -1,4 +1,4 @@
-# TrustLine ZW — Native-Speaker Translation Review Checklist
+# TrustLine ZW Native-Speaker Translation Review Checklist
 
 ## Status of all machine translations
 
