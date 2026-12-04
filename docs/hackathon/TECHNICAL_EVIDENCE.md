@@ -1,4 +1,4 @@
-# TrustLine — Technical Evidence
+# TrustLine Technical Evidence
 
 This document consolidates verified technical evidence for the hackathon
 submission. All measurements are from actual test runs or the live
