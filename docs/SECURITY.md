@@ -1,4 +1,4 @@
-# TrustLine — Security Guide
+# TrustLine Security Guide
 
 ## Production security measures
 
@@ -33,14 +33,14 @@
 ### Redaction
 - Phone numbers, email addresses, PINs/OTPs, national IDs, payment
   cards, and account numbers are redacted before transmission to CAIMEx.
-- **Best-effort only** — atypical formatting (e.g. spaced digits) may
+- **Best-effort only**  atypical formatting (e.g. spaced digits) may
   not be caught.
 
 ### Prompt-injection protection
 - 20+ injection patterns in English, Shona and Ndebele are detected.
 - Injected text never forces a verdict; a wrong-language AI response
   triggers fallback rather than surfacing.
-- **Not absolute** — novel adversarial inputs may evade detection.
+- **Not absolute** novel adversarial inputs may evade detection.
 
 ### Output sanitization
 - AI-generated phone numbers and URLs are stripped before responses
