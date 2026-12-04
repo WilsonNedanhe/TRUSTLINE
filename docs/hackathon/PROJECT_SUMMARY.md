@@ -1,4 +1,4 @@
-# TrustLine — Project Summary
+# TrustLine Project Summary
 
 **Team**: [Update with actual team names before submission]  
 **Track**: Financial inclusion / Consumer protection  
@@ -104,11 +104,4 @@ All figures from Phase 11 live evaluation (100 synthetic messages,
 | Mean inference latency | 7.5 s |
 | p95 latency | 13.6 s |
 
----
 
-## AI-assisted development disclosure
-
-TrustLine was built with AI-assisted coding tools throughout. All test
-results, evaluation metrics, and security findings reported are actual
-measured values. Financial calculations use deterministic Python Decimal
-arithmetic independent of any AI model.
