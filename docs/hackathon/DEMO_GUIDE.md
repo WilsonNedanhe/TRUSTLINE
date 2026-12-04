@@ -1,4 +1,4 @@
-# TrustLine — Demonstration Guide
+# TrustLine Demonstration Guide
 
 **Version**: v1.0.0-rc.1  
 **Purpose**: Hackathon demonstration using synthetic messages only.
@@ -161,7 +161,7 @@ The screenshot upload tab appears in the Scam Checker interface (if the Phase 9 
 - All messages above are synthetic.
 - Latency is typically 5–15 seconds per analysis (p95 = 13.6 s measured).
 - If the CAIMEX_API_KEY is not set, all analyses return a localized
-  UNCERTAIN fallback — the UI clearly labels this "FALLBACK".
+  UNCERTAIN fallback  the UI clearly labels this "FALLBACK".
 - The rate limit is 10 requests per minute per IP. Rapid testing may
   trigger 429 responses; the UI shows an amber "Rate limit reached"
   message.
