@@ -1,4 +1,4 @@
-# TrustLine — Deployment Guide
+# TrustLine Deployment Guide
 
 ## Overview
 
@@ -30,7 +30,7 @@ docker run -p 8000:8000 \
 
 | Variable | Required | Default | Notes |
 |---|---|---|---|
-| `CAIMEX_API_KEY` | Yes | — | Never commit |
+| `CAIMEX_API_KEY` | Yes |  | Never commit |
 | `CAIMEX_BASE_URL` | No | `https://api.caimex.ai/v1` | |
 | `CAIMEX_MODEL` | No | `caimex/auto` | |
 | `CAIMEX_TIMEOUT` | No | `30` | seconds |
