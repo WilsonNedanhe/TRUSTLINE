@@ -1,4 +1,4 @@
-# TrustLine — Judges FAQ
+# TrustLine Judges FAQ
 
 Answers to likely technical questions from judges. All answers are based
 on verified facts from the codebase and evaluation results.
