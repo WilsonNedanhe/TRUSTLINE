@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # TrustLine
 
 **AI-powered fraud detection and charge transparency for Zimbabwean mobile users.**
