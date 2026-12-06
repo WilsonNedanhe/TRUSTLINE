@@ -26,10 +26,10 @@ communicates; the numbers are always computed by the backend.
 
 | Feature | Status |
 |---|---|
-| Scam Checker — instant SCAM / LIKELY SCAM / UNCERTAIN / LIKELY GENUINE verdict | ✅ Live |
-| Charge Explainer — deterministic tariff comparison | ✅ Live (synthetic tariffs) |
+| Scam Checker instant SCAM / LIKELY SCAM / UNCERTAIN / LIKELY GENUINE verdict | ✅ Live |
+| Charge Explainer deterministic tariff comparison | ✅ Live (synthetic tariffs) |
 | English, Shona and Ndebele support | ✅ Live (translations unreviewed) |
-| Screenshot analysis (extract text from images) | 🔒 Disabled — requires policy review |
+| Screenshot analysis (extract text from images) | 🔒 Disabled requires policy review |
 | Rate limiting (10 req/min, 429 with Retry-After) | ✅ |
 | PII redaction before AI transmission | ✅ Best-effort |
 | Prompt-injection protection | ✅ Best-effort |
